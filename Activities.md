@@ -11,3 +11,15 @@ An activity is a concise and well-defined set of steps that a person can follow 
 # What is a Step
 
 A step is one of many small tasks that are to be performed in order to successfully complete the activity 
+
+# Karma
+
+Points that you earn on 
+
+* Starting an activity
+* Completing a step
+* more to come ... 
+
+# Plants
+
+Each activity belongs to one or more categories. The more activities you complete of a category, you are granted a virtual plant of this category that is a trophy emphasizing how expert you are on carrying out activities of a particular category.
