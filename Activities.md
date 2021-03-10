@@ -23,3 +23,7 @@ Points that you earn on
 # Plants
 
 Each activity belongs to one or more categories. The more activities you complete of a category, you are granted a virtual plant of this category that is a trophy emphasizing how expert you are on carrying out activities of a particular category.
+
+# Want to contribute an activity ?
+
+https://www.wadi.green/activity.html
